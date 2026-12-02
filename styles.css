@@ -26,9 +26,11 @@ button, input { max-width: 100%; font: inherit; }
 .site-header { position: relative; z-index: 20; height: 80px; border-bottom: 1px solid rgba(13,29,52,.12); background: rgba(247,244,237,.98); }
 .nav-wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { min-width: 0; display: flex; align-items: center; gap: 9px; color: var(--navy); }
-.brand-mark { width: 58px; height: 58px; flex: 0 0 auto; border-radius: 10px; object-fit: cover; }
+.brand-mark { width: 58px; height: 58px; flex: 0 0 auto; object-fit: contain; }
 .brand strong { display: block; font: 700 23px/1 var(--serif); letter-spacing: .12em; }
 .brand small { display: block; margin-top: 4px; font: 500 7px/1.25 var(--sans); letter-spacing: .05em; text-transform: uppercase; }
+.brand .brand-school { font-size: 21px; letter-spacing: .02em; line-height: 1.05; }
+.brand .brand-school + small { font-size: 8px; letter-spacing: .12em; }
 .menu-toggle { display: block; flex: 0 0 auto; padding: 10px 0 10px 10px; border: 0; background: transparent; }
 .menu-toggle span:not(.sr-only) { display: block; width: 25px; height: 1px; margin: 6px 0; background: var(--navy); transition: transform .2s, opacity .2s; }
 .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -66,6 +68,11 @@ h2 { color: var(--navy); font: 600 clamp(40px, 12vw, 50px)/1.03 var(--serif); le
 .hero-ornament { position: absolute; width: 330px; right: -120px; top: 50%; transform: translateY(-48%); opacity: .68; }
 .hero-ornament img { width: 100%; height: auto; }
 .hero-side-note { display: none; }
+
+@media (max-width: 639px) {
+  .hero { min-height: 0; padding: 76px 0 88px; }
+  .hero-ornament { width: 280px; right: -115px; opacity: .12; }
+}
 
 .section { padding: 82px 0; }
 .intro-grid { display: block; }
@@ -230,6 +237,8 @@ h2 { color: var(--navy); font: 600 clamp(40px, 12vw, 50px)/1.03 var(--serif); le
   .brand-mark { width: 72px; height: 72px; }
   .brand strong { font-size: 28px; }
   .brand small { font-size: 9px; letter-spacing: .07em; }
+  .brand .brand-school { font-size: 27px; }
+  .brand .brand-school + small { font-size: 10px; letter-spacing: .14em; }
   .menu-toggle { display: none; }
   .main-nav { position: static; display: flex; padding: 0; flex-direction: row; align-items: center; gap: 30px; background: none; border: 0; box-shadow: none; font-size: 14px; }
   .main-nav > a { padding: 0; border: 0; }
