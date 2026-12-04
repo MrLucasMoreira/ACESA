@@ -81,6 +81,7 @@
               <label><input type="radio" name="contribuicao" value="1000"><span><strong>R$ 1.000/mês ou mais</strong> — Contribuição patronal</span></label>
               <label><input type="radio" name="contribuicao" value="outro"><span><strong>Outro valor</strong> — Quero contribuir com outro valor mensal</span></label>
             </div>
+            <label class="other-amount" hidden><span>Valor mensal desejado</span><input type="text" name="contribuicao_outro" inputmode="decimal" placeholder="Ex.: R$ 150"></label>
             <p class="contribution-note">As faixas acima são referências de contribuição e não estabelecem diferentes graus de pertencimento à ACESA. Cada associado contribui segundo suas possibilidades e, sobretudo, segundo sua disposição de participar e colaborar com a obra.</p>
           </fieldset>
 
@@ -91,6 +92,7 @@
             <label class="consent-check"><input type="checkbox" name="lgpd" required><span>Li e aceito a <a href="politica-de-privacidade.html">Política de Privacidade</a> e autorizo o uso dos meus dados para contato institucional da ACESA.</span></label>
           </section>
 
+          <div class="hp-field" aria-hidden="true"><label>Não preencha este campo<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
           <button class="button button-gold" type="submit">Quero fazer parte da ACESA</button>
           <p class="form-note" role="status" aria-live="polite"></p>
           <p class="form-disclaimer">O envio deste formulário constitui uma solicitação de admissão. A efetivação da associação depende da aprovação da Diretoria, conforme previsto no Estatuto Social da ACESA.</p>

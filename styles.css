@@ -298,3 +298,11 @@ h2 { color: var(--navy); font: 600 clamp(40px, 12vw, 50px)/1.03 var(--serif); le
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+.other-amount { display: block; max-width: 340px; margin-top: 16px; }
+.other-amount[hidden] { display: none; }
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.association-form { position: relative; }
+.form-note.is-error { color: var(--wine); }
+.form-note.is-success { color: var(--navy); font-weight: 600; }
+.association-form button[disabled] { opacity: .6; cursor: wait; }
